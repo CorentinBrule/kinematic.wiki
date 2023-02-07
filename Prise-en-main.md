@@ -58,9 +58,9 @@ Pour modifier une variable exportée il faut cliquer dans l’arborescence du me
 
 > en laissant la souris au dessus du nom de la variable, une infobulle nous indique le rôle de cette variable. [n’existe pas encore en 3.5, [issue](https://github.com/godotengine/godot/issues/6204) et [PL](https://github.com/godotengine/godot/pull/35716)]
 
-## Sauvegarder le jeu
+## Sauvegarder le niveau
 
-**Si vous avez seulement fait des modifications expliquées dans cette section (pas touché au code ni à l’organisation des noeuds) vous pouvez sauvegardé les niveaux comme ceci :**
+**Si vous avez seulement fait des modifications expliquées dans cette section (pas touchez au code ni à l’organisation des nœuds) vous pouvez sauvegarder les niveaux comme ceci :**
 
 - allez dans le menu en haut au centre "Plugin", cliquer sur le bouton "Sauvegarder jeu", vérifier que le nom du fichier est cohérent (date, nom de l’atelier ou du groupe...)et garder l’extension ".json". Cliquer sur SAVE. Pour le ré-importer il faudra cliquer sur "Importer jeu" dans le menu "Plugin". 
 
