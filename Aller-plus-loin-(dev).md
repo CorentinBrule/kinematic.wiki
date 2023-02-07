@@ -18,6 +18,17 @@ Beaucoup de choix qui structurent le projet sont fait pour faciliter la manipula
 
 La structuration de l’arborescence des nœuds du projet permet de rendre visible dans la scene "Jeu" seulement les nœuds intéressants et faciles à modifier dans le cadre d’un atelier sur le level design et les bases du game design.
 
+## 2D Kinematic Character Demo
+
+Le projet a été créé et est maintenu comme un prolongement de l’exemple [2D Kinematic Character Demo](https://godotengine.org/asset-library/asset/113). Pour commencer à explorer le code, suivre les tutoriels associés permet de comprendre une grande partie du fonctionnement du nœud `Avatar` :
+
+- [Introduction à la physique](https://docs.godotengine.org/fr/stable/tutorials/physics/physics_introduction.html)
+- [Utiliser KinematicBody2D](https://docs.godotengine.org/fr/stable/tutorials/physics/using_kinematic_body_2d.html)
+- [Personnage cinématique (2D)](https://docs.godotengine.org/fr/stable/tutorials/physics/kinematic_character_2d.html)
+- [Vue d’ensemble du mouvement 2D](https://docs.godotengine.org/fr/stable/tutorials/2d/2d_movement.html)
+
+Il peut-être intéressant d’être familier avec les [TileMaps](https://docs.godotengine.org/fr/stable/tutorials/2d/using_tilemaps.html), un peu avec les [Signaux](https://docs.godotengine.org/fr/stable/getting_started/step_by_step/signals.html) et savoir [exporter une variable dans l’éditeur](https://docs.godotengine.org/fr/stable/tutorials/scripting/gdscript/gdscript_exports.html) pour commencer à rajouter des modes de déplacement et interactions avec des `Items`.
+
 ## Tilemap
 
 Les Tilemap sont des outils très faciles à prendre en main à l’usage mais assez complexes à utiliser dans le code et surtout dans les interactions physique. Ainsi, les tuiles qui sont sensées interagir avec le joueur au delà de la simple plateforme, sont remplacée au démarrage du niveau par des scènes StaticBody2D qui comportent les éléments nécessaires à leurs bon comportement (CollusionShape2D, Sprite, LightOccluder2D, animations, lights...). à part les plateforme noires, chaque tuile correspond donc à une scène qui sera importer en lieu et place.
