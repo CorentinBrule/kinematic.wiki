@@ -66,6 +66,8 @@ Par défaut, puisque tout est "empackagé", les fichiers json doivent être ajou
 
 Si on veut pouvoir les gérer indépendamment, il faut configurer un autre moyen que par le chemin "res://". Pour les binaires exécutables sur une machine les droits de lectures sur le disque ne semblent pas profondément différents, mais un export web nécessite des dispositions particulières : Godot ne peut pas naviguer dans les fichiers sur le serveur. Il peut lire ceux accessibles via une URL via `HTTPRequest`. Si on veut pouvoir modifier et surtout ajouter des niveaux sans réexporter l'intégralité du projet, il faut pouvoir lister les fichiers contenu dans un répertoire via une requête. J'ai donc bricolé le fichier `export/www/saves.php` qui permet de le faire (mais il faut PHP d'installé sur le serveur). Ça doit être faisable avec n'importe quel langage côté serveur.
 
+**La scène Menu doit être instanciée comme enfant du nœud Jeu pour permettre de passer d'une save à une autre.**
+
 ## Performance & moteur de rendu
 
 Ce projet est bien sur pensé pour fonctionner au sein de fortes contraintes matérielles. PC d’écoles et de centres de loisirs, Smartphone (à tester en profondeur et adapter UI), Raspberry Pi (à tester) et Web (export jouable mais aussi édition avec [web editor](https://editor.godotengine.org/releases/latest/)).
