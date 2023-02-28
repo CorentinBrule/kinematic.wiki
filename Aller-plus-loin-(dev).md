@@ -64,7 +64,9 @@ Par défaut, puisque tout est "empackagé", les fichiers json doivent être ajou
 > Filtre pour exporter des fichers/dossiers non-ressources:
 > save/*
 
-Si on veut pouvoir les gérer indépendamment, il faut configurer un autre moyen que par le chemin "res://". Pour les binaires exécutables sur une machine les droits de lectures sur le disque ne semblent pas profondément différents, mais un export web nécessite des dispositions particulières : Godot ne peut pas naviguer dans les fichiers sur le serveur. Il peut lire ceux accessibles via une URL via `HTTPRequest`. Si on veut pouvoir modifier et surtout ajouter des niveaux sans réexporter l'intégralité du projet, il faut pouvoir lister les fichiers contenu dans un répertoire via une requête. J'ai donc bricolé le fichier `export/www/saves.php` qui permet de le faire (mais il faut PHP d'installé sur le serveur). Ça doit être faisable avec n'importe quel langage côté serveur.
+Si on veut pouvoir les gérer indépendamment, il faut configurer un autre moyen que par le chemin "res://". Pour les binaires exécutables sur une machine les droits de lectures sur le disque ne semblent pas profondément différents, mais un export web nécessite des dispositions particulières : Godot ne peut pas naviguer dans les fichiers sur le serveur. Il peut lire ceux accessibles via une URL via `HTTPRequest`. Si on veut pouvoir modifier et surtout ajouter des niveaux sans réexporter l'intégralité du projet, il faut pouvoir lister les fichiers contenu dans un répertoire via une requête. J'ai donc bricolé le fichier `export/www/saves.php` qui retourne tout le contenu des fichiers json d'un répertoire `save/` (mais il faut PHP d'installé sur le serveur). Ça doit être faisable avec n'importe quel langage côté serveur. Il faut penser à changer l'attribut `save_server_url`.
+
+Les autres paramètres du nœud Jeu peuvent être intéressant pour l'export (`auto_cam` ...)
 
 **La scène Menu doit être instanciée comme enfant du nœud Jeu pour permettre de passer d'une save à une autre.**
 
