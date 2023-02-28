@@ -18,7 +18,7 @@ Il faut bien sur que le projet Godot contienne les Items appelé dans les sauveg
 
 La compatibilité avec les sauvegardes est au maximum maintenue. Les incompatibilités ne se feront que dans les releases « majeures » (v0.x.0) et j'essayerais de proposer des moyens de convertir les saves d'une version à une autre.
 
-## arborescence étrange
+## Arborescence étrange
 
 Beaucoup de choix qui structurent le projet sont fait pour faciliter la manipulation lors d’un atelier par une personne qui ne connaît pas forcément Godot et ne sait pas coder.
 
@@ -41,7 +41,7 @@ Il peut-être intéressant d’être familier avec les [TileMaps](https://docs.g
 
 Les Tilemap sont des outils très faciles à prendre en main à l’usage mais assez complexes à utiliser dans le code et surtout dans les interactions physique. Ainsi, les tuiles qui sont sensées interagir avec le joueur au delà de la simple plateforme, sont remplacée au démarrage du niveau par des scènes StaticBody2D qui comportent les éléments nécessaires à leurs bon comportement (CollusionShape2D, Sprite, LightOccluder2D, animations, lights...). à part les plateforme noires, chaque tuile correspond donc à une scène qui sera importer en lieu et place.
 
-## les Items
+## Items
 
 Au maximum, les effets physiques (déplacements et intéractions) offertent par les capacités/items sont codées dans le script attaché à chaque noeud capacité/item, qui héritent tous de la class `Item`. Ils contiennent les variables et fonctions propre à leur fonctionnement et modifie les états et attribues du noeud `Avatar`. L’intéractions entre deux items (ex: sauter alors qu’on escalade un mur) est géré dans `Avatar` par les états d’interaction (`jumping`, `bouncing`, `attacking`...).
 
@@ -56,8 +56,17 @@ Pour facilité au maximum l’usage de l’interface graphique, la gestion des s
 
 ## Export 
 
+Je me suis surtout intéressé à export HTML5, pour rendre accessible en ligne une compilation de niveau (résultat d'ateliers, exemple et démo...). La version exécuté depuis l'éditeur (avec le debug) n'a pas l'air si différentes des versions compilés pour les OS.
+La plus grande différence qu'il y a entre un projet Godot joué depuis l'éditeur et exporté, c'est la gestion des saves. 
 
-## performance & moteur de rendu
+- Par défaut, puisque tout est "empackagé", les fichiers json doivent être ajouté à l'export (ils vont être compilé et donc inextricablement liés avec le moteur). Avec ce réglage dans la fenêtre `Exporter`, onglet `Ressources`
+
+> Filtre pour exporter des fichers/dossiers non-ressources:
+> save/*
+
+- Si on veut pouvoir les gérer indépendamment, il faut configurer un autre moyen que par le chemin "res://". Pour les binaires exécutables sur une machine les droits de lectures sur le disque ne semblent pas profondément différents, mais un export web nécessite des dispositions particulières : Godot ne peut pas naviguer dans les fichiers sur le serveur. Il peut lire ceux accessibles via une URL via `HTTPRequest`. Si on veut pouvoir modifier et surtout ajouter des niveaux sans réexporter l'intégralité du projet, il faut pouvoir lister les fichiers contenu dans un répertoire via une requête. Je propose donc le fichier `export/www/saves.php` qui permet de le faire (mais il faut PHP d'installé sur le serveur)
+
+## Performance & moteur de rendu
 
 Ce projet est bien sur pensé pour fonctionner au sein de fortes contraintes matérielles. PC d’écoles et de centres de loisirs, Smartphone (à tester en profondeur et adapter UI), Raspberry Pi (à tester) et Web (export jouable mais aussi édition avec [web editor](https://editor.godotengine.org/releases/latest/)).
 
