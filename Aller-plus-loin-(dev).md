@@ -56,15 +56,15 @@ Pour facilité au maximum l’usage de l’interface graphique, la gestion des s
 
 ## Export 
 
-Je me suis surtout intéressé à export HTML5, pour rendre accessible en ligne une compilation de niveau (résultat d'ateliers, exemple et démo...). La version exécuté depuis l'éditeur (avec le debug) n'a pas l'air si différentes des versions compilés pour les OS.
+Je me suis surtout intéressé à l'export HTML5, pour rendre accessible en ligne une compilation de niveau (résultat d'ateliers, exemple et démo...) ou bricoler un jeu. La version exécuté depuis l'éditeur (avec le debug) n'a pas l'air si différentes des versions compilés pour les OS.
 La plus grande différence qu'il y a entre un projet Godot joué depuis l'éditeur et exporté, c'est la gestion des saves. 
 
-- Par défaut, puisque tout est "empackagé", les fichiers json doivent être ajouté à l'export (ils vont être compilé et donc inextricablement liés avec le moteur). Avec ce réglage dans la fenêtre `Exporter`, onglet `Ressources`
+Par défaut, puisque tout est "empackagé", les fichiers json doivent être ajouté à l'export (ils vont être compilé et donc inextricablement liés avec le moteur). Avec ce réglage dans la fenêtre `Exporter`, onglet `Ressources`
 
 > Filtre pour exporter des fichers/dossiers non-ressources:
 > save/*
 
-- Si on veut pouvoir les gérer indépendamment, il faut configurer un autre moyen que par le chemin "res://". Pour les binaires exécutables sur une machine les droits de lectures sur le disque ne semblent pas profondément différents, mais un export web nécessite des dispositions particulières : Godot ne peut pas naviguer dans les fichiers sur le serveur. Il peut lire ceux accessibles via une URL via `HTTPRequest`. Si on veut pouvoir modifier et surtout ajouter des niveaux sans réexporter l'intégralité du projet, il faut pouvoir lister les fichiers contenu dans un répertoire via une requête. Je propose donc le fichier `export/www/saves.php` qui permet de le faire (mais il faut PHP d'installé sur le serveur)
+Si on veut pouvoir les gérer indépendamment, il faut configurer un autre moyen que par le chemin "res://". Pour les binaires exécutables sur une machine les droits de lectures sur le disque ne semblent pas profondément différents, mais un export web nécessite des dispositions particulières : Godot ne peut pas naviguer dans les fichiers sur le serveur. Il peut lire ceux accessibles via une URL via `HTTPRequest`. Si on veut pouvoir modifier et surtout ajouter des niveaux sans réexporter l'intégralité du projet, il faut pouvoir lister les fichiers contenu dans un répertoire via une requête. J'ai donc bricolé le fichier `export/www/saves.php` qui permet de le faire (mais il faut PHP d'installé sur le serveur). Ça doit être faisable avec n'importe quel langage côté serveur.
 
 ## Performance & moteur de rendu
 
