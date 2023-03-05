@@ -82,6 +82,8 @@ Donc le projet utilise seulement GLES2 ([En termes d’API graphiques, le backen
 
 Même si les développeurs de Godot [réitèrent](https://godotengine.org/article/status-of-opengl-renderer) leur intention de garder un moteur OpenGL pour le web et les petites machines.. Il faudra peut-être continuer de maintenir le projet en 3.x pour garantir le fonctionnement sur du matériel plus ancien.
 
+Pour le moment, l'export web de projets en godot 4.0 est trop complex (Cross Origin Isolation & SharedArrayBuffer), le [tweet de Juan Linietsky](https://twitter.com/reduzio/status/1623253494021988353) va dans le sens d'attendre la 4.1
+
 ## pistes de choses à faire
 
 - vérifier la scene en utilisant le plugin (en cours)
