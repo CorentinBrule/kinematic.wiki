@@ -1,4 +1,4 @@
-## déroulé de l'atelier : Design-moi un jeu vidéo
+## déroulé d'un atelier
 
 Atelier - 1h30 (2h)
 
