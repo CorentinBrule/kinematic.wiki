@@ -82,7 +82,7 @@ Donc le projet utilise seulement GLES2 ([En termes d’API graphiques, le backen
 
 Même si les développeurs de Godot [réitèrent](https://godotengine.org/article/status-of-opengl-renderer) leur intention de garder un moteur OpenGL pour le web et les petites machines.. Il faudra peut-être continuer de maintenir le projet en 3.x pour garantir le fonctionnement sur du matériel plus ancien.
 
-~~Pour le moment, l'export web de projets en godot 4.0 est trop complex (Cross Origin Isolation & SharedArrayBuffer), le [tweet de Juan Linietsky](https://twitter.com/reduzio/status/1623253494021988353) va dans le sens d'attendre la 4.1~~ Depuis la 4.0, il faut configurer son serveur avec Cross Origin Isolation & SharedArrayBuffer pour pouvoir lancé les exports web dans le navigateur. Pour créer un serveur local pour tester les jeux rapidement, c'est maintenant un peu plus complex qu'un bon vieux `python -m http.server`, voir [cette page](https://gist.github.com/nisovin/cf9dd74678641fb70902866c79692b17) pour les idées de configs.
+~~Pour le moment, l'export web de projets en godot 4.0 est trop complex (Cross Origin Isolation & SharedArrayBuffer), le [tweet de Juan Linietsky](https://twitter.com/reduzio/status/1623253494021988353) va dans le sens d'attendre la 4.1~~ Depuis la 4.0, il faut configurer son serveur avec Cross Origin Isolation & SharedArrayBuffer pour pouvoir lancer les exports web dans le navigateur. Créer un serveur local pour tester les jeux rapidement est maintenant un peu plus complex qu'un bon vieux `python -m http.server`, voir [cette page](https://gist.github.com/nisovin/cf9dd74678641fb70902866c79692b17) pour les idées de configs.
 
 ## pistes de choses à faire
 
