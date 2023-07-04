@@ -10,9 +10,8 @@ en collectif - 15min
 
 > - Qui joue au jeux vidéos ?
 > - A quoi vous jouez ?
-> - De quels sortes sont ces jeux ? Des catégories, des genres ? Des points communs, des différences ?
-> - Quel rapport entre le design et les jeux vidéos ?
-> - Qui font les jeux vidéos ?
+> - De quels sortes sont ces jeux ? Des catégories, des genres ? Des points communs, des différences ? Où est la caméra ? 
+> - Qui font les jeux vidéos ? combien de temps ça peut prendre et combien de personne il faut ?
 
 Si possibilité de montrer [140](https://www.gog.com/fr/game/140_game) :
 
@@ -21,9 +20,11 @@ Si possibilité de montrer [140](https://www.gog.com/fr/game/140_game) :
 > - Où se trouve le personnage ? Quel est son but et quel est mon but en tant que joueu·r·se ?
 > - faire décrire ce qu'il y a l'écran pour se mettre d'accord sur le vocabulaire : plateforme, obstacle, *checkpoint*...
 
+[la page wikipedia](https://fr.wikipedia.org/wiki/140_(jeu_vid%C3%A9o)) pour plus d'info
+
 sinon :
 
-> - Essayer de parler d'un exemple courant de jeu de plateforme (Mario ?)
+> - Essayer de parler d'un exemple courant de jeu de plateforme (Mario bros ? dispo sur navigateur web [ici](https://supermario-game.com/fr))
 
 ### Atelier :
 
