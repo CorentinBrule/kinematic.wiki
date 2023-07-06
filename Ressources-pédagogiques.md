@@ -31,7 +31,7 @@ sinon :
 groupes entre 3 et 8 enfants (1 grande table par groupe) - 1h15 (1h30)
 
 L’atelier est divisé en deux temps :
-1) Travail sur papier > production des GDD
+1) Travail sur papier > production des Game Design Documents (GDD)
     - 5 minutes : présentation des outils qui vont être utilisés (Fiches *Avatar* et *mécaniques de jeu*)
    - 15 minutes :
       - tirage au sort ou choix de la couleur de l'Avatar 
