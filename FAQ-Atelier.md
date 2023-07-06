@@ -4,7 +4,7 @@ Liste de questions que peuvent se poser les encadrant ou les enfants pendant l'a
 
 * Où retrouver les jeux fait en atelier ?
 
-sur [https://brulé.net/kinématique](https://brulé.net/kinématique), au fur-et-mesure, si les sauvegardes n'ont pas été perdues. Et oui il y a des accents dans l'URL.
+sur [https://brulé.net/kinématique](https://brulé.net/kinématique), au fur et à mesure, si les sauvegardes n'ont pas été perdues. Et oui il y a des accents dans l'URL.
 
 * Comment y jouer ?
 
