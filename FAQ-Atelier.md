@@ -24,11 +24,11 @@ non, tout les carrés sont fixes, à part notre avatar. C'est déjà bien assez 
 
 non, c'est par le dessin du niveau, à l'aide des plateforme et des enemies/pièges que vous allez forcer le joueur ou la joueuse à passer par le chemin que vous avez prévu. Et si il/elle trouve des raccourcis, vous pouvez faire le choix de les laisser pour récompenser les bons joueu·r·se·s ou de les corriger.
 
-* Est-ce qu'on peut changer les graphismes du niveau / le skin du personnage.
+* Est-ce qu'on peut changer les graphismes du niveau / le skin du personnage ?
 
 oui, grace à votre imagination ! c'est un prototype donc non on ne peut pas changer les graphismes, à vous de raconter une bonne histoire et de construire un niveau cohérent pour que les joueurs et joueuses soient immerger dans votre jeu.
 Mais vous pouvez dessiner des graphismes sur papier vous avez le temps.
 
-* Est-ce qu'on peut rajouter de la musique.
+* Est-ce qu'on peut rajouter de la musique ?
 
 oui, grace à votre imagination ! Mais vous pouvez commencer à composer une musique sur papier vous avez le temps.
