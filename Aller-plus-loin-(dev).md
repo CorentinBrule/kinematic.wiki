@@ -82,7 +82,8 @@ Donc le projet utilise seulement GLES2 ([En termes d’API graphiques, le backen
 
 Même si les développeurs de Godot [réitèrent](https://godotengine.org/article/status-of-opengl-renderer) leur intention de garder un moteur OpenGL pour le web et les petites machines.. Il faudra peut-être continuer de maintenir le projet en 3.x pour garantir le fonctionnement sur du matériel plus ancien.
 
-~~Pour le moment, l'export web de projets en godot 4.0 est trop complex (Cross Origin Isolation & SharedArrayBuffer), le [tweet de Juan Linietsky](https://twitter.com/reduzio/status/1623253494021988353) va dans le sens d'attendre la 4.1~~ Depuis la 4.0, il faut configurer son serveur avec Cross Origin Isolation & SharedArrayBuffer pour pouvoir lancer les exports web dans le navigateur. Créer un serveur local pour tester les jeux rapidement est maintenant un peu plus complex qu'un bon vieux `python -m http.server`, voir [cette page](https://gist.github.com/nisovin/cf9dd74678641fb70902866c79692b17) pour les idées de configs. Le dépot de Godot propose [un script python](https://raw.githubusercontent.com/godotengine/godot/master/platform/web/serve.py) qui semble avoir ce rôle, à vérifier et à voir comment l'utiliser 
+~~Pour le moment, l'export web de projets en godot 4.0 est trop complexe (Cross Origin Isolation & SharedArrayBuffer), le [tweet de Juan Linietsky](https://twitter.com/reduzio/status/1623253494021988353) va dans le sens d'attendre la 4.1~~ Depuis la 4.0, il faut configurer son serveur avec Cross Origin Isolation & SharedArrayBuffer pour pouvoir lancer les exports web dans le navigateur. Créer un serveur local pour tester les jeux rapidement est maintenant un peu plus complex qu'un bon vieux `python -m http.server`, voir [cette page](https://gist.github.com/nisovin/cf9dd74678641fb70902866c79692b17) pour les idées de configs. Le dépot de Godot propose [un script python](https://raw.githubusercontent.com/godotengine/godot/master/platform/web/serve.py) qui semble avoir ce rôle, à vérifier et à voir comment l'utiliser (pourquoi pas faire une version de saves.php en python avec Flask pour tout rendre testable localement). Pour héberger un jeu avec le multi-thread (godot 4.0 -> 4.2.x) il faut un header http particulier, ~~impossible~~ ~~difficile~~ chiant à faire sur Yunohost ou Itchio par exemple.  
+Avec la [4.3 revient l'export web en mono-thread pour éviter les soucis de COOP/COEP](https://godotengine.org/article/progress-report-web-export-in-4-3/), pour l'instant avec des soucis de son. Ça arrive fort, à tester, peut-être plus stable en 4.4.  
 
 ## pistes de choses à faire
 
@@ -98,3 +99,5 @@ Même si les développeurs de Godot [réitèrent](https://godotengine.org/articl
     - prévisualisation avant importation
 
 - générer les documents pédagogiques à partir de Godot (grille de la carte, GDD)
+
+- un [EditorExportPlugin](https://docs.godotengine.org/en/stable/classes/class_editorexportplugin.html) pour tester et parametrer certaines choses au moment de l'export (par exemple, remettre la scene `Menu.tscn`...
