@@ -14,7 +14,7 @@ le projet se compose en réalité en différentes parties :
 
 Il faut donc différencier les modifications prévues et compatibles entre elles (les « niveaux» au sein d'un « jeu ») avec des changements dans le « moteur » qui peuvent créer des incompatibilités *hard lock* (bugs, messages d’erreurs, crash) et/ou *soft lock* (niveau qui ne peut plus être terminé parce que la physique a changée et donc un obstacle devient infranchissable).
 
-Il faut bien sur que le projet Godot contienne les Items appelé dans les sauvegardes (si vous en avez créé ou modifié) 
+Il faut bien sûr que le projet Godot contienne les Items appelés dans les sauvegardes (si vous en avez créé ou modifié) 
 
 La compatibilité avec les sauvegardes est au maximum maintenue. Les incompatibilités ne se feront que dans les releases « majeures » (v0.x.0) et j'essayerais de proposer des moyens de convertir les saves d'une version à une autre.
 
