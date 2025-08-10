@@ -39,16 +39,16 @@ Il peut-être intéressant d’être familier avec les [TileMaps](https://docs.g
 
 ## Tilemap
 
-Les Tilemap sont des outils très faciles à prendre en main à l’usage mais assez complexes à utiliser dans le code et surtout dans les interactions physique. Ainsi, les tuiles qui sont sensées interagir avec le joueur au delà de la simple plateforme, sont remplacée au démarrage du niveau par des scènes StaticBody2D qui comportent les éléments nécessaires à leurs bon comportement (CollusionShape2D, Sprite, LightOccluder2D, animations, lights...). à part les plateforme noires, chaque tuile correspond donc à une scène qui sera importer en lieu et place.
+Les Tilemap sont des outils très faciles à prendre en main visuellement mais assez complexes à utiliser dans le code et surtout dans les interactions physiques. Ainsi, les tuiles qui sont sensées interagir avec le joueur au delà de la simple plateforme, sont remplacées au démarrage du niveau par des scènes StaticBody2D qui comportent les éléments nécessaires à leurs bon comportement (CollusionShape2D, Sprite, LightOccluder2D, animations, lights...). À part les plateformes noires, chaque tuile correspond donc à une scène qui sera importée en lieu et place.
 
 ## Items
 
-Au maximum, les effets physiques (déplacements et intéractions) offertent par les capacités/items sont codées dans le script attaché à chaque noeud capacité/item, qui héritent tous de la class `Item`. Ils contiennent les variables et fonctions propre à leur fonctionnement et modifie les états et attribues du noeud `Avatar`. L’intéractions entre deux items (ex: sauter alors qu’on escalade un mur) est géré dans `Avatar` par les états d’interaction (`jumping`, `bouncing`, `attacking`...).
+Au maximum, les effets physiques (déplacements et interactions) offerts par les capacités/items sont codés dans le script attaché à chaque nœud capacité/item, qui héritent tous de la class `Item`. Ils contiennent les variables et fonctions propre à leur fonctionnement et modifient les états et attribues du nœud `Avatar`. L'interaction entre deux items (ex: sauter alors qu’on escalade un mur) est géré dans `Avatar` par les états d’interaction (`jumping`, `bouncing`, `attacking`...).
 
 Ajouter une capacité au personnage peut être plus ou moins complexe.
-- Si c’est une mécanique de déplacement qui n’intéragie pas avec d’autres, cela pourrait tenir en quelques lignes et ne nécessite que quelque connaissance de géométrie et une intuition de la physique et des vecteurs (voir `Voler`). 
-- Le besoin de prévoir une intéraction avec une autre capacité de déplacement, prévoire des bugs ou ajouter une animation demandera d’être un peu plus à laise avec Godot pour aller explorer l’objet `Avatar` et ses autres enfants (voir `Téléporter`, `Escalader`)
-- Créer une nouvelle intéraction entre le personnage et son environement nécéssitera de créer et modifier d’autres Objets (voir `Protéger`, `Détruire`)
+- Si c’est une mécanique de déplacement qui n’interagit pas avec d’autres, cela pourrait tenir en quelques lignes et ne nécessite que quelque connaissance de géométrie et une intuition de la physique et des vecteurs (par exemple l'item `Voler`). 
+- Le besoin de prévoir une interaction avec une autre capacité de déplacement, prévoir des bugs ou ajouter une animation demandera d’être un peu plus à l’aise avec Godot pour aller explorer l’objet `Avatar` et ses autres enfants (voir `Téléporter` ou `Escalader`)
+- Créer une nouvelle interaction entre le personnage et son environnement nécessitera de créer et modifier d’autres Objets (voir `Protéger`, `Détruire`)
 
 ## EditorPlugin
 
@@ -87,7 +87,6 @@ Avec la [4.3 revient l'export web en mono-thread pour éviter les soucis de COOP
 
 ## pistes de choses à faire
 
-- vérifier la scene en utilisant le plugin (en cours)
 - typage des variables dans la save json ? [{"type":type}](https://github.com/godotengine/godot/issues/11866)
 - outils de migrations de save.
 - BBcode dans "narrative" ([bug d’alignement à droite](https://github.com/godotengine/godot/issues/64738), solution pour la 4.0)
